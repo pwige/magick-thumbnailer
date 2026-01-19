@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=magick
+Exec=magick %i[0] -thumbnail "%sx%s>" %o
+MimeType=application/x-photoshop;application/photoshop;application/psd;image/psd;image/vnd.adobe.photoshop;image/x-photoshop;
